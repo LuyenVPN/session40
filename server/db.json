@@ -1,0 +1,50 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Quan Au",
+      "categoryId": 1,
+      "price": 200000,
+      "image": "http://res.cloudinary.com/dveci7ij7/image/upload/v1759252884/s0jtczddta0jfdvshedw.jpg",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Quan Coc",
+      "categoryId": 1,
+      "price": 200000,
+      "image": "http://res.cloudinary.com/dveci7ij7/image/upload/v1759252884/s0jtczddta0jfdvshedw.jpg",
+      "status": "inactive"
+    },
+    {
+      "id": 3,
+      "name": "Ao Dai",
+      "categoryId": 2,
+      "price": 1000000,
+      "image": "http://res.cloudinary.com/dveci7ij7/image/upload/v1759252884/s0jtczddta0jfdvshedw.jpg",
+      "status": "inactive"
+    },
+    {
+      "id": 4,
+      "name": "Ao Coc",
+      "categoryId": 2,
+      "price": 300000,
+      "image": "http://res.cloudinary.com/dveci7ij7/image/upload/v1759252884/s0jtczddta0jfdvshedw.jpg",
+      "status": "active"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Quan",
+      "describe": "Cac Loai Quan",
+      "status": "inactive"
+    },
+    {
+      "id": 2,
+      "name": "Ao",
+      "describe": "Cac Loai Ao",
+      "status": "active"
+    }
+  ]
+}
